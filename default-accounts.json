@@ -1,0 +1,717 @@
+[
+  {
+    "code": "1000",
+    "name": "Cash - On-Hand",
+    "type": "asset"
+  },
+  {
+    "code": "1001",
+    "name": "Cash - Bank",
+    "type": "asset"
+  },
+  {
+    "code": "1002",
+    "name": "Petty Cash",
+    "type": "asset"
+  },
+  {
+    "code": "1003",
+    "name": "Accounts Receivable - Trade",
+    "type": "asset"
+  },
+  {
+    "code": "1004",
+    "name": "Accounts Receivable - Employee",
+    "type": "asset"
+  },
+  {
+    "code": "1005",
+    "name": "Accounts Receivable - Other",
+    "type": "asset"
+  },
+  {
+    "code": "1006",
+    "name": "Prepaid Expenses - Rent",
+    "type": "asset"
+  },
+  {
+    "code": "1007",
+    "name": "Prepaid Expenses - Insurance",
+    "type": "asset"
+  },
+  {
+    "code": "1008",
+    "name": "Prepaid Expenses - Advertising",
+    "type": "asset"
+  },
+  {
+    "code": "1009",
+    "name": "Inventory - Raw Materials",
+    "type": "asset"
+  },
+  {
+    "code": "1010",
+    "name": "Inventory - Work in Progress",
+    "type": "asset"
+  },
+  {
+    "code": "1011",
+    "name": "Inventory - Finished Goods",
+    "type": "asset"
+  },
+  {
+    "code": "1012",
+    "name": "Inventory - Supplies",
+    "type": "asset"
+  },
+  {
+    "code": "1013",
+    "name": "Prepaid Taxes",
+    "type": "asset"
+  },
+  {
+    "code": "1014",
+    "name": "Accrued Income",
+    "type": "asset"
+  },
+  {
+    "code": "1015",
+    "name": "Short-Term Investments",
+    "type": "asset"
+  },
+  {
+    "code": "1020",
+    "name": "Property, Plant, and Equipment - Land",
+    "type": "asset"
+  },
+  {
+    "code": "1021",
+    "name": "Property, Plant, and Equipment - Buildings",
+    "type": "asset"
+  },
+  {
+    "code": "1022",
+    "name": "Property, Plant, and Equipment - Machinery and Equipment",
+    "type": "asset"
+  },
+  {
+    "code": "1023",
+    "name": "Property, Plant, and Equipment - Furniture & Fixtures",
+    "type": "asset"
+  },
+  {
+    "code": "1024",
+    "name": "Property, Plant, and Equipment - Vehicles",
+    "type": "asset"
+  },
+  {
+    "code": "1025",
+    "name": "Property, Plant, and Equipment - Leasehold Improvements",
+    "type": "asset"
+  },
+  {
+    "code": "1026",
+    "name": "Intangible Assets - Goodwill",
+    "type": "asset"
+  },
+  {
+    "code": "1027",
+    "name": "Intangible Assets - Software Licenses",
+    "type": "asset"
+  },
+  {
+    "code": "1028",
+    "name": "Intangible Assets - Patents and Trademarks",
+    "type": "asset"
+  },
+  {
+    "code": "1029",
+    "name": "Investments - Real Estate",
+    "type": "asset"
+  },
+  {
+    "code": "1030",
+    "name": "Investments - Stocks and Bonds",
+    "type": "asset"
+  },
+  {
+    "code": "1031",
+    "name": "Investments - Private Equity",
+    "type": "asset"
+  },
+  {
+    "code": "1040",
+    "name": "Accumulated Depreciation - Buildings",
+    "type": "asset"
+  },
+  {
+    "code": "1041",
+    "name": "Accumulated Depreciation - Equipment",
+    "type": "asset"
+  },
+  {
+    "code": "1042",
+    "name": "Accumulated Depreciation - Vehicles",
+    "type": "asset"
+  },
+  {
+    "code": "1043",
+    "name": "Accumulated Depreciation - Furniture & Fixtures",
+    "type": "asset"
+  },
+  {
+    "code": "1050",
+    "name": "Security Deposits",
+    "type": "asset"
+  },
+  {
+    "code": "1051",
+    "name": "Long-Term Prepaid Expenses",
+    "type": "asset"
+  },
+  {
+    "code": "1052",
+    "name": "Deferred Tax Assets",
+    "type": "asset"
+  },
+  {
+    "code": "2000",
+    "name": "Accounts Payable - Trade",
+    "type": "liability"
+  },
+  {
+    "code": "2001",
+    "name": "Accounts Payable - Employee",
+    "type": "liability"
+  },
+  {
+    "code": "2002",
+    "name": "Accounts Payable - Taxes",
+    "type": "liability"
+  },
+  {
+    "code": "2003",
+    "name": "Accrued Expenses - Salaries",
+    "type": "liability"
+  },
+  {
+    "code": "2004",
+    "name": "Accrued Expenses - Utilities",
+    "type": "liability"
+  },
+  {
+    "code": "2005",
+    "name": "Accrued Expenses - Taxes",
+    "type": "liability"
+  },
+  {
+    "code": "2006",
+    "name": "Short-Term Loans",
+    "type": "liability"
+  },
+  {
+    "code": "2007",
+    "name": "Customer Deposits",
+    "type": "liability"
+  },
+  {
+    "code": "2008",
+    "name": "Unearned Revenue - Service",
+    "type": "liability"
+  },
+  {
+    "code": "2009",
+    "name": "Unearned Revenue - Rent",
+    "type": "liability"
+  },
+  {
+    "code": "2010",
+    "name": "Notes Payable - Short-Term",
+    "type": "liability"
+  },
+  {
+    "code": "2011",
+    "name": "Current Portion of Long-Term Debt",
+    "type": "liability"
+  },
+  {
+    "code": "2012",
+    "name": "Sales Taxes Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2013",
+    "name": "Payroll Taxes Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2014",
+    "name": "Deferred Revenue - Memberships",
+    "type": "liability"
+  },
+  {
+    "code": "2015",
+    "name": "Deferred Revenue - Subscriptions",
+    "type": "liability"
+  },
+  {
+    "code": "2020",
+    "name": "Notes Payable - Long-Term",
+    "type": "liability"
+  },
+  {
+    "code": "2021",
+    "name": "Bank Loans - Long-Term",
+    "type": "liability"
+  },
+  {
+    "code": "2022",
+    "name": "Mortgage Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2023",
+    "name": "Bonds Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2024",
+    "name": "Deferred Tax Liabilities",
+    "type": "liability"
+  },
+  {
+    "code": "2025",
+    "name": "Pension Liabilities",
+    "type": "liability"
+  },
+  {
+    "code": "2026",
+    "name": "Capital Lease Obligations",
+    "type": "liability"
+  },
+  {
+    "code": "2027",
+    "name": "Contingent Liabilities",
+    "type": "liability"
+  },
+  {
+    "code": "2028",
+    "name": "Long-Term Customer Deposits",
+    "type": "liability"
+  },
+  {
+    "code": "2030",
+    "name": "Income Tax Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2031",
+    "name": "Interest Payable",
+    "type": "liability"
+  },
+  {
+    "code": "2032",
+    "name": "Legal Liabilities",
+    "type": "liability"
+  },
+  {
+    "code": "2033",
+    "name": "Environmental Liabilities",
+    "type": "liability"
+  },
+  {
+    "code": "3000",
+    "name": "Owner's Equity - Capital",
+    "type": "equity"
+  },
+  {
+    "code": "3001",
+    "name": "Partner's Capital",
+    "type": "equity"
+  },
+  {
+    "code": "3002",
+    "name": "Common Stock",
+    "type": "equity"
+  },
+  {
+    "code": "3003",
+    "name": "Preferred Stock",
+    "type": "equity"
+  },
+  {
+    "code": "3004",
+    "name": "Additional Paid-In Capital",
+    "type": "equity"
+  },
+  {
+    "code": "3005",
+    "name": "Treasury Stock",
+    "type": "equity"
+  },
+  {
+    "code": "3006",
+    "name": "Retained Earnings",
+    "type": "equity"
+  },
+  {
+    "code": "3007",
+    "name": "Accumulated Other Comprehensive Income",
+    "type": "equity"
+  },
+  {
+    "code": "3008",
+    "name": "Owner's Drawings",
+    "type": "equity"
+  },
+  {
+    "code": "3009",
+    "name": "Dividends Declared",
+    "type": "equity"
+  },
+  {
+    "code": "3010",
+    "name": "Stock Options Outstanding",
+    "type": "equity"
+  },
+  {
+    "code": "3011",
+    "name": "Minority Interest",
+    "type": "equity"
+  },
+  {
+    "code": "4000",
+    "name": "Revenue - Sales - Product",
+    "type": "revenue"
+  },
+  {
+    "code": "4001",
+    "name": "Revenue - Sales - Service",
+    "type": "revenue"
+  },
+  {
+    "code": "4002",
+    "name": "Revenue - Sales - Online Sales",
+    "type": "revenue"
+  },
+  {
+    "code": "4003",
+    "name": "Revenue - Sales - Wholesale",
+    "type": "revenue"
+  },
+  {
+    "code": "4004",
+    "name": "Revenue - Subscription Sales",
+    "type": "revenue"
+  },
+  {
+    "code": "4005",
+    "name": "Revenue - Membership Fees",
+    "type": "revenue"
+  },
+  {
+    "code": "4006",
+    "name": "Revenue - Licensing Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4010",
+    "name": "Revenue - Rental Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4011",
+    "name": "Revenue - Consulting Fees",
+    "type": "revenue"
+  },
+  {
+    "code": "4012",
+    "name": "Revenue - Interest Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4013",
+    "name": "Revenue - Dividend Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4014",
+    "name": "Revenue - Commission Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4015",
+    "name": "Revenue - Royalty Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4016",
+    "name": "Revenue - Gain on Sale of Assets",
+    "type": "revenue"
+  },
+  {
+    "code": "4017",
+    "name": "Revenue - Foreign Exchange Gains",
+    "type": "revenue"
+  },
+  {
+    "code": "4018",
+    "name": "Revenue - Other Income",
+    "type": "revenue"
+  },
+  {
+    "code": "4020",
+    "name": "Sales Returns and Allowances",
+    "type": "revenue"
+  },
+  {
+    "code": "4021",
+    "name": "Sales Discounts",
+    "type": "revenue"
+  },
+  {
+    "code": "4022",
+    "name": "Customer Refunds",
+    "type": "revenue"
+  },
+  {
+    "code": "4023",
+    "name": "Bad Debt Recovery",
+    "type": "revenue"
+  },
+  {
+    "code": "5000",
+    "name": "Cost of Goods Sold - Raw Materials",
+    "type": "expense"
+  },
+  {
+    "code": "5001",
+    "name": "Cost of Goods Sold - Direct Labor",
+    "type": "expense"
+  },
+  {
+    "code": "5002",
+    "name": "Cost of Goods Sold - Manufacturing Overhead",
+    "type": "expense"
+  },
+  {
+    "code": "5003",
+    "name": "Cost of Goods Sold - Shipping",
+    "type": "expense"
+  },
+  {
+    "code": "5004",
+    "name": "Cost of Goods Sold - Freight-in",
+    "type": "expense"
+  },
+  {
+    "code": "5005",
+    "name": "Cost of Goods Sold - Packaging",
+    "type": "expense"
+  },
+  {
+    "code": "5010",
+    "name": "Operating Expense - Salaries and Wages",
+    "type": "expense"
+  },
+  {
+    "code": "5010.1",
+    "name": "Salaries - Administrative",
+    "type": "expense"
+  },
+  {
+    "code": "5010.2",
+    "name": "Salaries - Sales",
+    "type": "expense"
+  },
+  {
+    "code": "5011",
+    "name": "Operating Expense - Rent",
+    "type": "expense"
+  },
+  {
+    "code": "5011.1",
+    "name": "Office Rent",
+    "type": "expense"
+  },
+  {
+    "code": "5011.2",
+    "name": "Warehouse Rent",
+    "type": "expense"
+  },
+  {
+    "code": "5011.3",
+    "name": "Retail Store Rent",
+    "type": "expense"
+  },
+  {
+    "code": "5012",
+    "name": "Operating Expense - Utilities",
+    "type": "expense"
+  },
+  {
+    "code": "5012.1",
+    "name": "Electricity",
+    "type": "expense"
+  },
+  {
+    "code": "5012.2",
+    "name": "Water",
+    "type": "expense"
+  },
+  {
+    "code": "5012.3",
+    "name": "Internet",
+    "type": "expense"
+  },
+  {
+    "code": "5012.4",
+    "name": "Telephone",
+    "type": "expense"
+  },
+  {
+    "code": "5013",
+    "name": "Operating Expense - Insurance",
+    "type": "expense"
+  },
+  {
+    "code": "5014",
+    "name": "Operating Expense - Advertising",
+    "type": "expense"
+  },
+  {
+    "code": "5014.1",
+    "name": "Digital Marketing",
+    "type": "expense"
+  },
+  {
+    "code": "5014.2",
+    "name": "Print Advertising",
+    "type": "expense"
+  },
+  {
+    "code": "5014.3",
+    "name": "Trade Shows and Events",
+    "type": "expense"
+  },
+  {
+    "code": "5015",
+    "name": "Operating Expense - Depreciation and Amortization",
+    "type": "expense"
+  },
+  {
+    "code": "5015.1",
+    "name": "Depreciation - Buildings",
+    "type": "expense"
+  },
+  {
+    "code": "5015.2",
+    "name": "Depreciation - Equipment",
+    "type": "expense"
+  },
+  {
+    "code": "5015.3",
+    "name": "Amortization - Intangibles",
+    "type": "expense"
+  },
+  {
+    "code": "5016",
+    "name": "Operating Expense - Travel and Entertainment",
+    "type": "expense"
+  },
+  {
+    "code": "5016.1",
+    "name": "Travel",
+    "type": "expense"
+  },
+  {
+    "code": "5016.2",
+    "name": "Meals and Entertainment",
+    "type": "expense"
+  },
+  {
+    "code": "5016.3",
+    "name": "Hotel and Lodging",
+    "type": "expense"
+  },
+  {
+    "code": "5016.4",
+    "name": "Airfare and Transportation",
+    "type": "expense"
+  },
+  {
+    "code": "5020",
+    "name": "Non-Operating Expense - Interest Expense",
+    "type": "expense"
+  },
+  {
+    "code": "5021",
+    "name": "Non-Operating Expense - Bad Debt Expense",
+    "type": "expense"
+  },
+  {
+    "code": "5022",
+    "name": "Non-Operating Expense - Loss on Sale of Assets",
+    "type": "expense"
+  },
+  {
+    "code": "5023",
+    "name": "Non-Operating Expense - Foreign Exchange Losses",
+    "type": "expense"
+  },
+  {
+    "code": "5024",
+    "name": "Non-Operating Expense - Income Tax Expense",
+    "type": "expense"
+  },
+  {
+    "code": "5025",
+    "name": "Non-Operating Expense - Legal Fees",
+    "type": "expense"
+  },
+  {
+    "code": "5026",
+    "name": "Non-Operating Expense - Environmental Expenses",
+    "type": "expense"
+  },
+  {
+    "code": "5030",
+    "name": "Other Expense - Donations and Contributions",
+    "type": "expense"
+  },
+  {
+    "code": "5031",
+    "name": "Other Expense - Research and Development",
+    "type": "expense"
+  },
+  {
+    "code": "5032",
+    "name": "Other Expense - Bank Fees",
+    "type": "expense"
+  },
+  {
+    "code": "5033",
+    "name": "Other Expense - Professional Fees",
+    "type": "expense"
+  },
+  {
+    "code": "5033.1",
+    "name": "Consulting Fees",
+    "type": "expense"
+  },
+  {
+    "code": "5033.2",
+    "name": "Audit Fees",
+    "type": "expense"
+  },
+  {
+    "code": "5034",
+    "name": "Other Expense - Software Subscriptions",
+    "type": "expense"
+  },
+  {
+    "code": "5035",
+    "name": "Other Expense - Licensing Fees",
+    "type": "expense"
+  }
+]
