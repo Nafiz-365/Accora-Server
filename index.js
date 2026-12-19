@@ -168,7 +168,7 @@ const readJournalInput = (body) => {
     normalizedLines.push({ accountId, debit, credit });
   }
 
-  if (Math.abs(totalDebits - totalCredits) > 0.01) {
+  if (Math.abs(totalDebits - totalCredits) >= 0.01) {
     return { error: "Total debits must equal total credits." };
   }
 
