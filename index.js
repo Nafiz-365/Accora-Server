@@ -255,6 +255,10 @@ const seedUserAccounts = async (user) => {
   }
 };
 
+app.get("/", (req, res) => {
+  res.json({ status: "ok", message: "Accora API is running" });
+});
+
 app.get(
   "/api/health",
   asyncHandler(async (req, res) => {
