@@ -74,7 +74,7 @@ const authenticateToken = asyncHandler(async (req, res, next) => {
 
   let payload;
   try {
-    ({ payload } = await jwtVerify(token, jwks));
+    ({ payload } = await jwtVerify(token, jwks, { issuer: CLIENT_URLS[0] }));
   } catch {
     return res.status(401).json({ error: "Invalid or expired token" });
   }
@@ -117,11 +117,21 @@ const readAccountInput = (body) => {
   return { value: { code, name, type } };
 };
 
+const isValidIsoDate = (value) => {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    return false;
+  }
+  const parsed = new Date(`${value}T00:00:00Z`);
+  return (
+    !Number.isNaN(parsed.getTime()) &&
+    parsed.toISOString().slice(0, 10) === value
+  );
+};
+
 const readJournalInput = (body) => {
   const { date, description, isAdjusting, lines } = body || {};
   if (
-    typeof date !== "string" ||
-    Number.isNaN(Date.parse(date)) ||
+    !isValidIsoDate(date) ||
     typeof description !== "string" ||
     !description.trim() ||
     description.trim().length > 500 ||
@@ -218,17 +228,31 @@ const seedUserAccounts = async (user) => {
 
   const ids = await nextIds("accounts", missing.length);
   const createdAt = new Date().toISOString();
-  await accounts.insertMany(
-    missing.map((account, index) => ({
-      id: ids[index],
-      ownerId: user.sub,
-      ...account,
-      balance: 0,
-      created_at: createdAt,
-    })),
-    { ordered: true },
-  );
-  return missing.length;
+  try {
+    await accounts.insertMany(
+      missing.map((account, index) => ({
+        id: ids[index],
+        ownerId: user.sub,
+        ...account,
+        balance: 0,
+        created_at: createdAt,
+      })),
+      { ordered: false },
+    );
+    return missing.length;
+  } catch (error) {
+    const writeErrors = Array.isArray(error?.writeErrors)
+      ? error.writeErrors
+      : [];
+    const onlyDuplicateKeys =
+      error?.code === 11000 &&
+      (writeErrors.length === 0 ||
+        writeErrors.every((writeError) => writeError?.code === 11000));
+    if (onlyDuplicateKeys) {
+      return error?.result?.insertedCount ?? 0;
+    }
+    throw error;
+  }
 };
 
 app.get(
