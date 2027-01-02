@@ -215,5 +215,3 @@ npm run check   # Run syntax validation (node --check index.js)
     - `GET /api/health` returns `{ "status": "ok", "message": "Server is running" }`
     - Unauthenticated `GET /api/accounts` returns `401`
     - Authenticated sign-up → seed defaults → create balanced entry → delete conflict check all work end-to-end.
-
-    
